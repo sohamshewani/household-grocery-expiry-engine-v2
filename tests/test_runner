@@ -1,0 +1,11 @@
+#!/bin/bash
+# Test runner for household-grocery-expiry-engine
+
+# Compile the executable
+make
+
+# Run unit tests
+./unit_tests
+
+# Run integration tests
+./integration_tests

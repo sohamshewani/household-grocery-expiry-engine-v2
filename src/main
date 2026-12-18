@@ -1,0 +1,10 @@
+# src/main.c - Main module of household-grocery-expiry-engine
+#include <stdio.h>
+#include <stdlib.h>
+#include "config.h"
+
+int main() {
+	printf("Household Grocery Expiry Engine is running.
+");
+	return 0;
+}
